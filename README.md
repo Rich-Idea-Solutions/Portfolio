@@ -1,4 +1,4 @@
-# [<img src="docs/assets/logo.png"> My Portfolio](https://ryanbalieiro.github.io/react-portfolio-template/) by Saba P
+# [<img src="docs/assets/logo.png"> My Portfolio](https://ryanbalieiro.github.io/react-portfolio-template/) by Enis P
 
 A sleek, futuristic portfolio template for developers – built with **React** and **Bootstrap 5**.
 
@@ -19,7 +19,7 @@ Here's a list of live versions of the template:
 
 | #     | Version             | Description                                             | URL                                                                     |
 |-------|---------------------|---------------------------------------------------------|-------------------------------------------------------------------------|
-| 🟢    | Saba P (default) | Latest deployment of the template here on GitHub pages. | [Preview](https://ryanbalieiro.github.io/react-portfolio-template/)     |
+| 🟢    | Enis P (default) | Latest deployment of the template here on GitHub pages. | [Preview](https://ryanbalieiro.github.io/react-portfolio-template/)     |
 | 🟣    | Emily Park          | An example of how the template can be customized.       | [Preview](https://ryansandbox.github.io/emily-park-react-portfolio/)    |
 | 🔵    | Michael Özkan       | Another example of how the template can be customized.  | [Preview](https://ryansandbox.github.io/michael-ozkan-react-portfolio/) |
 
@@ -95,9 +95,9 @@ Follow these additional tutorials to further enhance your portfolio with advance
 
 ## About
 
-This template was created by and is maintained by **[Saba P](https://ryanbalieiro.com/)**.
+This template was created by and is maintained by **[Enis P](https://ryanbalieiro.com/)**.
 
-It's based on the **[React](https://reactjs.org/)** framework created by Jordan Walke, and the **[Bootstrap](https://getbootstrap.com/)** framework created by Saba P.
+It's based on the **[React](https://reactjs.org/)** framework created by Jordan Walke, and the **[Bootstrap](https://getbootstrap.com/)** framework created by Enis P.
 
 Additional frameworks and plugins used include:
 - **Smooth Scrollbar**: A customizable scrollbar plugin.

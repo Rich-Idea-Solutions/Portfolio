@@ -43,15 +43,15 @@
                     "img": "images/pictures/timeline-place-udacity.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2021, "month": 1},
-                    "dateEnd": {"year": 2021, "month": 6},
+                    "dateStart": {"year": 2012, "month": 1},
+                    "dateEnd": {"year": 2014, "month": 6},
                     "locales": {
                         "en": {
-                            "title": "PHP Development {{Nanodegree}}",
+                            "title": "C++ Development {{Nanodegree}}",
                             "province": "",
                             "country": "Remote",
                             "institution": "Udacity",
-                            "text": "Successfully completed an intensive Nanodegree program with a strong emphasis on [[PHP development]], where I gained comprehensive, hands-on experience in building dynamic and scalable web applications.",
+                            "text": "Successfully completed an intensive Nanodegree program with a strong emphasis on [[C++ development]], where I gained comprehensive, hands-on experience in building dynamic and scalable web applications.",
                             "list": [],
                             "tags": []
                         },
@@ -86,15 +86,15 @@
                     "img": "images/pictures/timeline-place-mit.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2021, "month": 4},
-                    "dateEnd": {"year": 2024, "month": 9},
+                    "dateStart": {"year": 2012, "month": 4},
+                    "dateEnd": {"year": 2016, "month": 9},
                     "locales": {
                         "en": {
-                            "title": "{{Bachelor}} in Computer Science",
-                            "province": "| Tbilisi ",
-                            "country": "Goergia",
-                            "institution": "Tbilisi State University",
-                            "text": "Earned a [[Bachelor's degree in Computer Science]], focusing on algorithms, data structures, software engineering, and web development. Gained hands-on experience through various programming projects, coding boot camps, and many collaborative team-based software development activities.",
+                            "title": "{{Master}} in Computer Science",
+                            "province": "| Tuzla ",
+                            "country": "Bosnia and Herzegovina",
+                            "institution": "IT fakultet",
+                            "text": "Earned a [[Master's degree in Computer Science]], focusing on algorithms, data structures, software engineering, and web development. Gained hands-on experience through various programming projects, coding boot camps, and many collaborative team-based software development activities.",
                             "list": [],
                             "tags": []
                         },
@@ -136,11 +136,11 @@
                     "dateEnd": {"year": "2025", "month": "11"},
                     "locales": {
                         "en": {
-                            "title": "{{Senior}} in Fullstack development",
-                            "province": "| Tbilisi ",
-                            "country": "Goergia",
-                            "institution": "Appelian Software",
-                            "text": "Completed a comprehensive Senior's program focused on [[fullstack]], including:",
+                            "title": "{{Senior}} Reverse Engineer",
+                            "province": "| Remote ",
+                            "country": "Bosnia and Herzegovina",
+                            "institution": "Microsoft",
+                            "text": "Completed a comprehensive Senior's program focused on [[Computer Engineering]], including:",
                             "list": [
                                 "Backend",
                                 "Frontend",
@@ -169,9 +169,9 @@
                         },
                         "fr": {
                             "title": "{{Master}} en Intelligence Artificielle",
-                            "province": "| Tbilisi ",
-                            "country": "Goergia",
-                            "institution": "Appelian Software",
+                            "province": "| Tuzla ",
+                            "country": "Bosnia and Herzegovina",
+                            "institution": "IT fakultet",
                             "text": "J'ai terminé un programme de master complet axé sur [[les sujets avancés en IA]], notamment :",
                             "list": [
                                 "Apprentissage automatique",

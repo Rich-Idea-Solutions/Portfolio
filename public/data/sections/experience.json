@@ -44,17 +44,17 @@
                     "img": "images/pictures/timeline-place-coursera.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2022, "month": 6},
-                    "dateEnd": {"year": 2023, "month": 12},
+                    "dateStart": {"year": 2012, "month": 1},
+                    "dateEnd": {"year": 2014, "month": 12},
                     "locales": {
                         "en": {
-                            "title": "{{Full-Stack}} Engineer",
+                            "title": "{{C++} Developer",
                             "province": "",
                             "country": "Remote when in university",
                             "institution": "Coursera",
                             "text": "Worked on enhancing the Coursera website by implementing new features and improving user experience, utilizing both frontend and backend technologies to ensure seamless functionality.",
                             "list": [],
-                            "tags": ["NodeJS", "Laravel", "REST APIs", "Docker"]
+                            "tags": ["Python", "C++/CLI", "PE, ELF", "APK"]
                         },
                         "es": {
                             "title": "Ingeniero {{Full-Stack}}",
@@ -86,56 +86,18 @@
                     }
                 },
                 {
-                    "id": 3,
-                    "img": "images/pictures/timeline-place-adobe.png",
-                    "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2024, "month": 1},
-                    "dateEnd": {"year": 2024, "month": 9},
-                    "locales": {
-                        "en": {
-                            "title": "{{Backend}} Engineer",
-                            "province": "Tbilisi",
-                            "country": "Georgia",
-                            "institution": "Fullstack seniro developer",
-                            "text": "Contributed to the development of robust backend systems for Adobe Creative Cloud, integrating third-party services and improving data processing efficiency through cloud functions.",
-                            "list": [],
-                            "tags": ["JavaScript", "Flutter", "MongoDB", "CodeIgniter", "Kubernetes"]
-                        },
-                        "es": {
-                            "title": "Ingeniero {{Backend}}",
-                            "province": "Tbilisi",
-                            "country": "EU, remote",
-                            "institution": "Adobe Inc",
-                            "text": "Contribuí al desarrollo de sistemas backend robustos para Adobe Creative Cloud, integrando servicios de terceros y mejorando la eficiencia del procesamiento de datos mediante funciones en la nube.",
-                            "list": [],
-                            "tags": []
-                        },
-                        "fr": {
-                            "title": "Ingénieur {{Backend}}",
-                            "province": "New York",
-                            "country": "États-Unis",
-                            "institution": "Adobe Inc",
-                            "text": "Participation au développement de systèmes backend robustes pour Adobe Creative Cloud, intégration de services tiers et amélioration de l’efficacité du traitement des données via des fonctions cloud.",
-                            "list": [],
-                            "tags": []
-                        }
-                
-                    }
-                },
-                {
                     "id": 4,
                     "img": "",
                     "faIcon": "fa-brands fa-apple",
                     "faIconColors": {"bg": "#111", "fill": "#EEE"},
-                    "dateStart": {"year": 2024, "month": 10},
+                    "dateStart": {"year": 2016, "month": 10},
                     "dateEnd": {"now": true},
                     "locales": {
                         "en": {
-                            "title": "{{Senior Backend}} Developer",
-                            "province": "Tbilisi",
-                            "country": "Georgia",
-                            "institution": "Appelian Software",
+                            "title": "{{Reverse Engineer}} ",
+                            "province": "Remote",
+                            "country": "Bosnia and Herzegovina",
+                            "institution": "Microsoft",
                             "text": "Leading a team of developers to design and implement backend solutions for Apple's services, with a focus on:",
                             "list": [
                                 "Security",
@@ -144,7 +106,7 @@
                                 "Optimizing database performance with PostgreSQL",
                                 "Building services with Swift, PHP, and GraphQL"
                             ],
-                            "tags": ["JavaScript", "React", "NodeJS", "PHP", "REST APIs"]
+                            "tags": ["Bluetooth", "Wi-Fi", "AI", "C++/CLI", "PE, ELF", "APK", "REST APIs"]
                         },
                         "es": {
                             "title": "Desarrollador {{Senior Backend}}",

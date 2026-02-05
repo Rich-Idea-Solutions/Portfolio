@@ -1,5 +1,5 @@
 /**
- * @author Saba P
+ * @author Enis P
  * @description Use this script to create new articles.
  *
  * @usage

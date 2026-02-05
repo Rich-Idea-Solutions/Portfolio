@@ -1,5 +1,5 @@
 /**
- * @author Saba P
+ * @author Enis P
  * @date 2025-05-10
  * @description This provider manages the navigation between sections and categories in the application.
  */

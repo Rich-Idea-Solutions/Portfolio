@@ -1,5 +1,5 @@
 /**
- * @author Saba P
+ * @author Enis P
  * @description Handy utilities to present console messages within your npm scripts.
  */
 export const useNpmLogger = () => {
