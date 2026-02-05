@@ -10,14 +10,14 @@
 
     "locales": {
         "en": {            "localized_name": "Enis P",
-            "localized_name_stylized": " [[Enis {{Papava}}]]",
+            "localized_name_stylized": " [[Enis {{Pandur}}]]",
             "status_message_available_for_freelance": "Available for freelance!",
             "roles": [
                 "Backend Developer",
                 "Frontend Developer",
                 "Optimization & SEO:",
-                "WordPress",
-                "Laravel, Vue.js",
+                "C++",
+                "Blutooth, Wi-Fi",
                 "Maintenance & Support"
                 
             ],
